@@ -1,23 +1,10 @@
 # Commute Compare
 
-2026-11-03 release batch: verified task clarity, draft recovery and final display/export details. [Release scope and validation limits](docs/RELEASE-20261103.md). Earlier local-only notes remain as history.
-
-Final display/export polish verified locally; calculation and persistence contracts retained. Unpublished. [Changes and checks](docs/FINAL-DETAIL-20261103.md).
-
-Independent task-flow rechecks passed; changes remain local and unpublished. [Review scope and untested limits](docs/INDEPENDENT-REVIEW-20261103.md).
-
-2026-11-03 local review fixes: sibling tools open in new tabs; unfinished text is restored separately from confirmed results. No push, merge or publication. [Behavior and checks](docs/DRAFT-RECOVERY-20261103.md).
-
-2026-11-03 · 本地迭代 / local only, not published: Active record medians, ranges, N and archived estimates agree across UI, summary and JSON. Changed conditions require reconfirmation, with sparse-tail uncertainty retained. A download recovery link belongs to one confirmed snapshot and disappears when it is stale. Tests (19), type checks and build passed; the actual JSON file contains median 39, N=3 and no justified target-tail departure time. [验收记录](docs/TASK-CLARITY-20261103.md)。
-
-Visual refresh approved after user review, 2026-11-02: [design, references and before/after screenshots](docs/VISUAL-CRAFT-20261102.md). Existing product behavior is preserved; the merge commit and Pages workflow record publication.
-
-
 [中文](README.md) · [Project index](https://github.com/AndyZhang666666/AndyZhang666666/blob/main/PROJECTS.en.md) · [Live demo](https://andyzhang666666.github.io/commute-compare/)
 
-Does the route with a shorter typical trip let you leave later?
+**The faster route on average might require an earlier start.**
 
-Approved release, 2026-11-02: Optional budget and earliest-departure constraints, trial-record previews and reconfirmed decisions now share one workspace. Model checks, a static build and integrated browser review are complete; this release ships with the portfolio. [Design and boundaries](docs/PERSONAL-ROUTE-20261101.md).
+Enter three illustrative door-to-door durations, `35, 39, 50` minutes. Compare the proposed departure time with the estimate, then preview one more trip before applying it. With only three observations you cannot reliably estimate a 5% tail. The tool uses your records locally and has no live traffic feed.
 
 ![Actual Commute Compare interface](docs/assets/visual-craft-20261102/after-desktop.jpg)
 
@@ -63,6 +50,25 @@ These commands are provided for reproduction; this documentation update did not 
 
 Use the repository’s existing licence and notices. This update does not change usage rights.
 
+<details>
+<summary>Earlier releases and review notes (status at the time)</summary>
+
+2026-11-03 release batch: verified task clarity, draft recovery and final display/export details. [Release scope and validation limits](docs/RELEASE-20261103.md). Earlier local-only notes remain as history.
+
+Final display/export polish verified locally; calculation and persistence contracts retained. Unpublished. [Changes and checks](docs/FINAL-DETAIL-20261103.md).
+
+Independent task-flow rechecks passed; changes remain local and unpublished. [Review scope and untested limits](docs/INDEPENDENT-REVIEW-20261103.md).
+
+2026-11-03 local review fixes: sibling tools open in new tabs; unfinished text is restored separately from confirmed results. No push, merge or publication. [Behavior and checks](docs/DRAFT-RECOVERY-20261103.md).
+
+2026-11-03 · 本地迭代 / local only, not published: Active record medians, ranges, N and archived estimates agree across UI, summary and JSON. Changed conditions require reconfirmation, with sparse-tail uncertainty retained. A download recovery link belongs to one confirmed snapshot and disappears when it is stale. Tests (19), type checks and build passed; the actual JSON file contains median 39, N=3 and no justified target-tail departure time. [验收记录](docs/TASK-CLARITY-20261103.md)。
+
+Visual refresh approved after user review, 2026-11-02: [design, references and before/after screenshots](docs/VISUAL-CRAFT-20261102.md). Existing product behavior is preserved; the merge commit and Pages workflow record publication.
+
+Approved release, 2026-11-02: Optional budget and earliest-departure constraints, trial-record previews and reconfirmed decisions now share one workspace. Model checks, a static build and integrated browser review are complete; this release ships with the portfolio. [Design and boundaries](docs/PERSONAL-ROUTE-20261101.md).
+
 ## Personal inputs and portable results · 2026-11-01
 
 This update adds personal inputs and a portable result, with the reviewed implementation integrated through a release branch. Compare personal routes, calibrate one route with records, and save a reason with an independent decision snapshot. Estimates and recorded observations remain distinct. Changed inputs require confirmation before exporting a current choice.
+
+</details>
