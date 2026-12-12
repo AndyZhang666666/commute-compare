@@ -120,3 +120,8 @@ button:active:not(:disabled) { transform:translateY(1px); }
 .trade-grid > div > small + small { margin-top:4px; }
 .trade-grid strong.trade-ratio-near { font-size:20px; line-height:1.65; letter-spacing:0; }
 .trade-grid .trade-ratio-value { color:var(--muted); font-variant-numeric:tabular-nums; }
+
+.route-basis{margin-top:14px;border-block:1px solid var(--border);padding:10px 0;font-size:13px;line-height:1.65;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.route-basis>div{display:flex;flex-wrap:wrap;gap:0 20px;color:var(--muted)}
+.route-basis+.trade-grid{font-variant-numeric:tabular-nums;align-items:start}
+@media(max-width:700px){.personal-decision .route-basis+.trade-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.personal-decision .trade-grid>div:nth-child(3){grid-column:1/-1}.personal-decision .trade-grid>div strong{font-size:clamp(20px,6vw,27px);overflow-wrap:anywhere}}
